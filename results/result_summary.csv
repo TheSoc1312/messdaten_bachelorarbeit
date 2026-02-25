@@ -1,0 +1,81 @@
+domain,entity,metric,value,unit,notes
+AF,FTV10 | Fibonacci,success95_rate_pct,100.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV10 | Fibonacci,relative_score_mean_pct,100.7802184118568,%,Mittlerer relativer Tenengrad-Score
+AF,FTV10 | Four-Step,success95_rate_pct,100.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV10 | Four-Step,relative_score_mean_pct,102.32926932365648,%,Mittlerer relativer Tenengrad-Score
+AF,FTV10 | Golden Section,success95_rate_pct,100.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV10 | Golden Section,relative_score_mean_pct,101.07558251803015,%,Mittlerer relativer Tenengrad-Score
+AF,FTV10 | Hill Climbing,success95_rate_pct,93.33333333333333,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV10 | Hill Climbing,relative_score_mean_pct,100.36023679753141,%,Mittlerer relativer Tenengrad-Score
+AF,FTV10 | MSPR,success95_rate_pct,100.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV10 | MSPR,relative_score_mean_pct,101.93314210683123,%,Mittlerer relativer Tenengrad-Score
+AF,FTV10 | Parabolic,success95_rate_pct,96.66666666666667,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV10 | Parabolic,relative_score_mean_pct,101.87174539201337,%,Mittlerer relativer Tenengrad-Score
+AF,FTV20 | Fibonacci,success95_rate_pct,0.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV20 | Fibonacci,relative_score_mean_pct,83.11342493604778,%,Mittlerer relativer Tenengrad-Score
+AF,FTV20 | Four-Step,success95_rate_pct,100.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV20 | Four-Step,relative_score_mean_pct,100.75352528805318,%,Mittlerer relativer Tenengrad-Score
+AF,FTV20 | Golden Section,success95_rate_pct,6.25,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV20 | Golden Section,relative_score_mean_pct,84.72843551296206,%,Mittlerer relativer Tenengrad-Score
+AF,FTV20 | Hill Climbing,success95_rate_pct,93.75,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV20 | Hill Climbing,relative_score_mean_pct,98.49187678273157,%,Mittlerer relativer Tenengrad-Score
+AF,FTV20 | MSPR,success95_rate_pct,6.25,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV20 | MSPR,relative_score_mean_pct,82.36519741336515,%,Mittlerer relativer Tenengrad-Score
+AF,FTV20 | Parabolic,success95_rate_pct,15.625,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV20 | Parabolic,relative_score_mean_pct,76.93913222204631,%,Mittlerer relativer Tenengrad-Score
+AF,FTV30 | Fibonacci,success95_rate_pct,3.3333333333333335,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV30 | Fibonacci,relative_score_mean_pct,50.58288717000299,%,Mittlerer relativer Tenengrad-Score
+AF,FTV30 | Four-Step,success95_rate_pct,100.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV30 | Four-Step,relative_score_mean_pct,99.68915469306138,%,Mittlerer relativer Tenengrad-Score
+AF,FTV30 | Golden Section,success95_rate_pct,3.3333333333333335,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV30 | Golden Section,relative_score_mean_pct,50.964613998767796,%,Mittlerer relativer Tenengrad-Score
+AF,FTV30 | Hill Climbing,success95_rate_pct,66.66666666666666,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV30 | Hill Climbing,relative_score_mean_pct,94.68172185311298,%,Mittlerer relativer Tenengrad-Score
+AF,FTV30 | MSPR,success95_rate_pct,90.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV30 | MSPR,relative_score_mean_pct,96.88248181454433,%,Mittlerer relativer Tenengrad-Score
+AF,FTV30 | Parabolic,success95_rate_pct,10.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV30 | Parabolic,relative_score_mean_pct,81.32150005659746,%,Mittlerer relativer Tenengrad-Score
+AF,FTV40 | Fibonacci,success95_rate_pct,0.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV40 | Fibonacci,relative_score_mean_pct,48.43817488088458,%,Mittlerer relativer Tenengrad-Score
+AF,FTV40 | Four-Step,success95_rate_pct,100.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV40 | Four-Step,relative_score_mean_pct,101.71947060161202,%,Mittlerer relativer Tenengrad-Score
+AF,FTV40 | Golden Section,success95_rate_pct,0.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV40 | Golden Section,relative_score_mean_pct,49.87340194548795,%,Mittlerer relativer Tenengrad-Score
+AF,FTV40 | Hill Climbing,success95_rate_pct,93.33333333333333,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV40 | Hill Climbing,relative_score_mean_pct,98.32128485337418,%,Mittlerer relativer Tenengrad-Score
+AF,FTV40 | MSPR,success95_rate_pct,86.66666666666667,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV40 | MSPR,relative_score_mean_pct,99.32334811015185,%,Mittlerer relativer Tenengrad-Score
+AF,FTV40 | Parabolic,success95_rate_pct,0.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV40 | Parabolic,relative_score_mean_pct,79.94544963661136,%,Mittlerer relativer Tenengrad-Score
+AF,FTV60 | Fibonacci,success95_rate_pct,3.3333333333333335,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV60 | Fibonacci,relative_score_mean_pct,65.03066159085049,%,Mittlerer relativer Tenengrad-Score
+AF,FTV60 | Four-Step,success95_rate_pct,100.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV60 | Four-Step,relative_score_mean_pct,104.55931788780318,%,Mittlerer relativer Tenengrad-Score
+AF,FTV60 | Golden Section,success95_rate_pct,10.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV60 | Golden Section,relative_score_mean_pct,67.39101034354259,%,Mittlerer relativer Tenengrad-Score
+AF,FTV60 | Hill Climbing,success95_rate_pct,13.333333333333334,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV60 | Hill Climbing,relative_score_mean_pct,54.85695603189576,%,Mittlerer relativer Tenengrad-Score
+AF,FTV60 | MSPR,success95_rate_pct,53.333333333333336,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV60 | MSPR,relative_score_mean_pct,90.20433835952306,%,Mittlerer relativer Tenengrad-Score
+AF,FTV60 | Parabolic,success95_rate_pct,3.3333333333333335,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,FTV60 | Parabolic,relative_score_mean_pct,54.253994361625274,%,Mittlerer relativer Tenengrad-Score
+AF,OPT-MH140 | Fibonacci,success95_rate_pct,48.333333333333336,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,OPT-MH140 | Fibonacci,relative_score_mean_pct,64.88850986624861,%,Mittlerer relativer Tenengrad-Score
+AF,OPT-MH140 | Four-Step,success95_rate_pct,100.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,OPT-MH140 | Four-Step,relative_score_mean_pct,99.33228392972299,%,Mittlerer relativer Tenengrad-Score
+AF,OPT-MH140 | Golden Section,success95_rate_pct,50.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,OPT-MH140 | Golden Section,relative_score_mean_pct,72.79342615211732,%,Mittlerer relativer Tenengrad-Score
+AF,OPT-MH140 | Hill Climbing,success95_rate_pct,56.666666666666664,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,OPT-MH140 | Hill Climbing,relative_score_mean_pct,90.6951934886866,%,Mittlerer relativer Tenengrad-Score
+AF,OPT-MH140 | MSPR,success95_rate_pct,78.33333333333333,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,OPT-MH140 | MSPR,relative_score_mean_pct,97.09995969314603,%,Mittlerer relativer Tenengrad-Score
+AF,OPT-MH140 | Parabolic,success95_rate_pct,50.0,%,Anteil Läufe mit >=95% Exhaustive-Referenzscore
+AF,OPT-MH140 | Parabolic,relative_score_mean_pct,76.8645458484389,%,Mittlerer relativer Tenengrad-Score
+Correlation,CORR_FTV30_scan01,pearson_r,0.9647401991306571,-,Pearson-Korrelation Tenengrad vs MTF50
+Correlation,CORR_FTV30_scan01,peak_offset_um_ten_minus_mtf,19.99999999998181,µm,Abstand Peak-Lage Tenengrad minus MTF50
+Correlation,CORR_FTV30_scan02,pearson_r,0.9654592976954364,-,Pearson-Korrelation Tenengrad vs MTF50
+Correlation,CORR_FTV30_scan02,peak_offset_um_ten_minus_mtf,9.999999999990905,µm,Abstand Peak-Lage Tenengrad minus MTF50
+Correlation,all_scans,pearson_r_mean,0.9650997484130468,-,Mittelwert über Korrelation-Scans
+MTF,all_edges,cv_pct_max,3.815211619484964,%,Maximaler CV über Kanten (K1-relevant)
+MTF,all_edges,cv_pct_mean,1.7090711387245223,%,Mittlerer CV über Kanten
+MTF,rotation_compare,mtf50_mean_delta_lpmm_0deg_minus_90deg,-7.496857343642944,lp/mm,Mittelwertdifferenz über alle Kanten/Wdh.

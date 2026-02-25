@@ -9,8 +9,7 @@ __pycache__/
 venv/
 
 # Plots & Ergebnisse – werden vom Skript regeneriert
-plots/
-results/
+
 
 # Jupyter
 .ipynb_checkpoints/

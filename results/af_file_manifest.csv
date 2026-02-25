@@ -1,0 +1,10 @@
+file,file_id,run_alias,objective,rows,algorithms_detected,repetition_min,repetition_max,repetitions_count
+autofocus_measurements_20260205_191227.csv,20260205_191227,AF_FTV10_run01,FTV10,6195,"exhaustive, fibonacci, fourstep, golden, hill_climb, mspr, parabolic",1,25,25
+autofocus_measurements_20260206_121824.csv,20260206_121824,AF_FTV20_run01,FTV20,6524,"exhaustive, fibonacci, fourstep, golden, hill_climb, mspr, parabolic",1,27,27
+autofocus_measurements_20260206_142547.csv,20260206_142547,AF_FTV20_run02,FTV20,3860,"exhaustive, fibonacci, fourstep, golden, hill_climb, mspr, parabolic",1,5,5
+autofocus_measurements_20260206_152220.csv,20260206_152220,AF_FTV10_run02,FTV10,3096,"exhaustive, fibonacci, fourstep, golden, hill_climb, mspr, parabolic",1,5,5
+autofocus_measurements_20260206_161203.csv,20260206_161203,AF_FTV30_run01,FTV30,7760,"exhaustive, fibonacci, fourstep, golden, hill_climb, mspr, parabolic",1,30,30
+autofocus_measurements_20260209_105354.csv,20260209_105354,AF_FTV40_run01,FTV40,7801,"exhaustive, fibonacci, fourstep, golden, hill_climb, mspr, parabolic",1,30,30
+autofocus_measurements_20260209_130216.csv,20260209_130216,AF_OPT-MH140_run01,OPT-MH140,7970,"exhaustive, fibonacci, fourstep, golden, hill_climb, mspr, parabolic",1,30,30
+autofocus_measurements_20260209_164957.csv,20260209_164957,AF_FTV60_run01,FTV60,8970,"exhaustive, fibonacci, fourstep, golden, hill_climb, mspr, parabolic",1,30,30
+autofocus_measurements_20260211_125446.csv,20260211_125446,AF_OPT-MH140_run02,OPT-MH140,9714,"exhaustive, fibonacci, fourstep, golden, hill_climb, mspr, parabolic",1,30,30

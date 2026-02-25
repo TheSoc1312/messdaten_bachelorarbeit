@@ -1,0 +1,9 @@
+folder,file,file_id,run_alias,rotation_group,rows,repetitions,edges
+mtf_verification,mtf_full_curves_20260223_162205.csv,20260223_162205,MTF_N01,0deg,1210,10,4
+mtf_verification,mtf_full_curves_20260223_162635.csv,20260223_162635,MTF_N02,0deg,1210,10,4
+mtf_verification,mtf_full_curves_20260223_162939.csv,20260223_162939,MTF_N03,0deg,1210,10,4
+mtf_verification,mtf_full_curves_20260223_163331.csv,20260223_163331,MTF_N04,0deg,1210,10,4
+mtf_verification,mtf_full_curves_20260223_163715.csv,20260223_163715,MTF_N05,0deg,1210,10,4
+mtf_verification 90 degree rotatet,mtf_full_curves_20260223_180036.csv,20260223_180036,MTF_R01,90deg,1290,10,4
+mtf_verification 90 degree rotatet,mtf_full_curves_20260223_180321.csv,20260223_180321,MTF_R02,90deg,1290,10,4
+mtf_verification 90 degree rotatet,mtf_full_curves_20260223_180558.csv,20260223_180558,MTF_R03,90deg,1291,10,4
